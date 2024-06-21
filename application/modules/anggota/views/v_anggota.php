@@ -7,7 +7,7 @@
 					<a href="#" class="card-action card-action-dismiss" data-card-dismiss></a>
 				</div>
 
-				<h2 class="card-title">Guru</h2>
+				<h2 class="card-title">Anggota</h2>
 			</header>
 			<div class="card-body">
 				<table class="table table-responsive-md mb-0">

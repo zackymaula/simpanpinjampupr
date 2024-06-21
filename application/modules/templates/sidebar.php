@@ -24,65 +24,31 @@
 						</li>
 
 						<li>
-							<a class="nav-link" href="<?= base_url('siswa') ?>">
-								<i class="bx bx-loader-circle" aria-hidden="true"></i>
-								<span>Siswa</span>
+							<a class="nav-link" href="<?= base_url('anggota') ?>">
+								<i class="bx bx-user" aria-hidden="true"></i>
+								<span>Anggota</span>
 							</a>
 						</li>
 
 						<li>
-							<a class="nav-link" href="<?= base_url('guru') ?>">
-								<i class="bx bx-table" aria-hidden="true"></i>
-								<span>Guru</span>
+							<a class="nav-link" href="<?= base_url('pinjaman') ?>">
+								<i class="bx bx-money-withdraw" aria-hidden="true"></i>
+								<span>Pinjaman</span>
 							</a>
 						</li>
 
-						<li class="nav-parent">
-							<a class="nav-link" href="#">
-								<i class="bx bx-collection" aria-hidden="true"></i>
-								<span>Menu Levels</span>
+						<li>
+							<a class="nav-link" href="<?= base_url('angsuran') ?>">
+								<i class="bx bx-credit-card" aria-hidden="true"></i>
+								<span>Angsuran</span>
 							</a>
-							<ul class="nav nav-children">
-								<li>
-									<a>
-										First Level
-									</a>
-								</li>
-								<li class="nav-parent">
-									<a class="nav-link" href="#">
-										Second Level
-									</a>
-									<ul class="nav nav-children">
-										<li>
-											<a>
-												Second Level Link #1
-											</a>
-										</li>
-										<li>
-											<a>
-												Second Level Link #2
-											</a>
-										</li>
-										<li class="nav-parent">
-											<a class="nav-link" href="#">
-												Third Level
-											</a>
-											<ul class="nav nav-children">
-												<li>
-													<a>
-														Third Level Link #1
-													</a>
-												</li>
-												<li>
-													<a>
-														Third Level Link #2
-													</a>
-												</li>
-											</ul>
-										</li>
-									</ul>
-								</li>
-							</ul>
+						</li>
+
+						<li>
+							<a class="nav-link" href="<?= base_url('simpanan') ?>">
+								<i class="bx bx-wallet" aria-hidden="true"></i>
+								<span>Simpanan</span>
+							</a>
 						</li>
 
 					</ul>
@@ -115,16 +81,17 @@
 			<div class="right-wrapper text-end">
 				<ol class="breadcrumbs">
 					<li>
-						<a href="index.html">
+						<a href="#">
 							<i class="bx bx-home-alt"></i>
 						</a>
 					</li>
 
 					<li><span><?= $title ?></span></li>
+					<li><span></span></li>
 
 				</ol>
 
-				<a class="sidebar-right-toggle" data-open="sidebar-right"><i class="fas fa-chevron-left"></i></a>
+				<!-- <a class="sidebar-right-toggle" data-open="sidebar-right"><i class="fas fa-chevron-left"></i></a> -->
 			</div>
 		</header>
 

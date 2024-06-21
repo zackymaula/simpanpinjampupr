@@ -1,6 +1,6 @@
 		</section>
 		</div>
-
+		<!-- 
 		<aside id="sidebar-right" class="sidebar-right">
 			<div class="nano">
 				<div class="nano-content">
@@ -27,7 +27,8 @@
 							<ul>
 								<li class="status-online">
 									<figure class="profile-picture">
-										<img src="<?= base_url('assets/template') ?>/img/!sample-user.jpg" alt="Joseph Doe" class="rounded-circle">
+										<img src="<? //= base_url('assets/template') 
+													?>/img/!sample-user.jpg" alt="Joseph Doe" class="rounded-circle">
 									</figure>
 									<div class="profile-info">
 										<span class="name">Joseph Doe Junior</span>
@@ -36,7 +37,8 @@
 								</li>
 								<li class="status-online">
 									<figure class="profile-picture">
-										<img src="<?= base_url('assets/template') ?>/img/!sample-user.jpg" alt="Joseph Doe" class="rounded-circle">
+										<img src="<? //= base_url('assets/template') 
+													?>/img/!sample-user.jpg" alt="Joseph Doe" class="rounded-circle">
 									</figure>
 									<div class="profile-info">
 										<span class="name">Joseph Doe Junior</span>
@@ -45,7 +47,8 @@
 								</li>
 								<li class="status-offline">
 									<figure class="profile-picture">
-										<img src="<?= base_url('assets/template') ?>/img/!sample-user.jpg" alt="Joseph Doe" class="rounded-circle">
+										<img src="<? //= base_url('assets/template') 
+													?>/img/!sample-user.jpg" alt="Joseph Doe" class="rounded-circle">
 									</figure>
 									<div class="profile-info">
 										<span class="name">Joseph Doe Junior</span>
@@ -54,7 +57,8 @@
 								</li>
 								<li class="status-offline">
 									<figure class="profile-picture">
-										<img src="<?= base_url('assets/template') ?>/img/!sample-user.jpg" alt="Joseph Doe" class="rounded-circle">
+										<img src="<? //= base_url('assets/template') 
+													?>/img/!sample-user.jpg" alt="Joseph Doe" class="rounded-circle">
 									</figure>
 									<div class="profile-info">
 										<span class="name">Joseph Doe Junior</span>
@@ -67,7 +71,7 @@
 					</div>
 				</div>
 			</div>
-		</aside>
+		</aside> -->
 		</section>
 
 		<!-- Vendor -->
