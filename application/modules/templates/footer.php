@@ -86,6 +86,7 @@
 		<script src="<?= base_url('assets/template') ?>/vendor/jquery-placeholder/jquery.placeholder.js"></script>
 
 		<!-- Specific Page Vendor -->
+		<script src="<?= base_url('assets/template') ?>/vendor/jquery-validation/jquery.validate.js"></script>
 		<script src="<?= base_url('assets/template') ?>/vendor/select2/js/select2.js"></script>
 		<script src="<?= base_url('assets/template') ?>/vendor/pnotify/pnotify.custom.js"></script>
 		<script src="<?= base_url('assets/template') ?>/vendor/datatables/media/js/jquery.dataTables.min.js"></script>
@@ -109,6 +110,7 @@
 		<script src="<?= base_url('assets/template') ?>/js/theme.init.js"></script>
 
 		<!-- Examples -->
+		<script src="<?= base_url('assets/template') ?>/js/examples/examples.validation.js"></script>
 		<script src="<?= base_url('assets/template') ?>/js/examples/examples.modals.js"></script>
 		<script src="<?= base_url('assets/template') ?>/js/examples/examples.datatables.default.js"></script>
 		<script src="<?= base_url('assets/template') ?>/js/examples/examples.datatables.row.with.details.js"></script>

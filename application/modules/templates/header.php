@@ -9,9 +9,9 @@
 	<title>Simpan Pinjam DPUPR | <?= $title ?></title>
 	<link rel="icon" type="image/x-icon" href="<?= base_url('assets/template') ?>/img/logo-dinas/Logo_Kota_Kediri.png">
 
-	<meta name="keywords" content="HTML5 Admin Template" />
-	<meta name="description" content="Porto Admin - Responsive HTML5 Template">
-	<meta name="author" content="okler.net">
+	<meta name="keywords" content="Aplikasi Simpan Pinjam DPUPR" />
+	<meta name="description" content="Aplikasi Simpan Pinjam DPUPR">
+	<meta name="author" content="zackymaula.net">
 
 	<!-- Mobile Metas -->
 	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
