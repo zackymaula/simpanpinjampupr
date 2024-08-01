@@ -25,6 +25,7 @@
 							<th>Jangka Waktu Pinjaman (bulan)</th>
 							<th>Nilai Angsuran per Bulan</th>
 							<th>Aksi</th>
+							<!-- TEST -->
 						</tr>
 					</thead>
 					<tbody>
