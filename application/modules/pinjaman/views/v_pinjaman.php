@@ -15,7 +15,7 @@
 				<table class="table table-bordered table-striped mb-0" id="datatable-default">
 
 					<thead>
-						<tr><!-- class="text-center" -->
+						<tr>
 							<th>No</th>
 							<th>Kode Pinjaman</th>
 							<th>ID Anggota</th>
@@ -25,7 +25,6 @@
 							<th>Jangka Waktu Pinjaman (bulan)</th>
 							<th>Nilai Angsuran per Bulan</th>
 							<th>Aksi</th>
-							<!-- TEST -->
 						</tr>
 					</thead>
 					<tbody>

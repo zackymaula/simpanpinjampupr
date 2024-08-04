@@ -15,7 +15,7 @@
 				<table class="table table-bordered table-striped mb-0" id="datatable-default">
 
 					<thead>
-						<tr><!-- class="text-center" -->
+						<tr>
 							<th>No</th>
 							<th>ID Anggota</th>
 							<th>Nama</th>
@@ -40,7 +40,7 @@
 							<td><?= "" //$key->nomor_telepon 
 								?></td>
 							<td>
-								<button href="#edit<?= '' //$key->id_siswa 
+								<button href="#DETAIL<?= '' //$key->id_siswa 
 													?>" class="mb-1 mt-1 me-1 modal-basic btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class=" fas fa-eye"></i></button>
 								<button href="#edit<?= '' //$key->id_siswa 
 													?>" class="mb-1 mt-1 me-1 modal-basic btn btn-warning btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Edit"><i class="fas fa-edit"></i></button>

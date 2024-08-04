@@ -3,7 +3,7 @@
         <form id="form" action="<?= base_url('pinjaman/tambah_aksi') ?>" class="form-horizontal" method="POST" onsubmit="return confirm('Yakin untuk menyimpan data?');">
             <section class="card">
                 <header class="card-header">
-                    <h2 class="card-title">Tambah Pinjaman</h2>
+                    <h2 class="card-title"><?= $title ?></h2>
                 </header>
                 <div class="card-body">
                     <div class="form-group row pb-3">
@@ -36,7 +36,7 @@
                     <div class="form-group row pb-3">
                         <label class="col-sm-3 control-label text-sm-end pt-2">Nilai Pinjaman (Rp) <span class="required">*</span></label>
                         <div class="col-sm-5">
-                            <input type="text" name="nilai_pinjaman" class="form-control" required placeholder="Contoh : 1000000">
+                            <input type="number" min="0" name="nilai_pinjaman" class="form-control" required placeholder="Contoh : 1000000">
                         </div>
                     </div>
                     <div class="form-group row pb-3">
@@ -48,7 +48,7 @@
                     <div class="form-group row pb-3">
                         <label class="col-sm-3 control-label text-sm-end pt-2">Jangka Waktu Pinjaman (bulan) <span class="required">*</span></label>
                         <div class="col-sm-5">
-                            <input type="text" name="jangka_waktu_pinjaman" class="form-control" required placeholder="Contoh : 12">
+                            <input type="number" min="0" name="jangka_waktu_pinjaman" class="form-control" required placeholder="Contoh : 12">
                         </div>
                     </div>
                     <div class="form-group row pb-3">
