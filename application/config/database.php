@@ -75,11 +75,11 @@ $query_builder = TRUE;
 
 $db['default'] = array(
 	'dsn'	=> '',
-	// 'hostname' => 'localhost:8889',	//for my mac
-	'hostname' => 'localhost',
+	'hostname' => 'localhost:8889',	//for my mac
+	'password' => 'root',			//for my mac
+	// 'hostname' => 'localhost',
+	// 'password' => '',
 	'username' => 'root',
-	// 'password' => 'root',			//for my mac
-	'password' => '',
 	'database' => 'ci-crud-hmvc',
 	'dbdriver' => 'mysqli',
 	'dbprefix' => '',

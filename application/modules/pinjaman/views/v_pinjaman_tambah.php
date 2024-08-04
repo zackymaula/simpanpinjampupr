@@ -9,15 +9,9 @@
                     <div class="form-group row pb-3">
                         <label class="col-sm-3 control-label text-sm-end pt-2">Tanggal Pinjaman <span class="required">*</span></label>
                         <div class="col-sm-5">
-                            <input type="text" name="tgl_pinjaman" class="form-control" required autofocus>
+                            <input type="text" name="tgl_pinjaman" data-plugin-datepicker class="form-control" required placeholder="00/00/0000">
                         </div>
                     </div>
-                    <!-- <div class="form-group row pb-3">
-                        <label class="col-sm-3 control-label text-sm-end pt-2">Pilih Data Anggota <span class="required">*</span></label>
-                        <div class="col-sm-5">
-                            <input type="text" name="data_anggota" class="form-control" required>
-                        </div>
-                    </div> -->
                     <div class="form-group row pb-3">
                         <label class="col-lg-3 control-label text-lg-end pt-2">Pilih Anggota <span class="required">*</span></label>
                         <div class="col-lg-5">
