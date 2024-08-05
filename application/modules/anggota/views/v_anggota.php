@@ -26,18 +26,18 @@
 					</thead>
 					<tbody>
 						<?php $no = 1;
-						//foreach ($anggota as $key) : 
+						foreach ($anggota as $key) : 
 						?>
 						<tr>
-							<td><?= "" //$no++ 
+							<td><?= $no++ 
 								?></td>
-							<td><?= "" //$key->nama_siswa 
+							<td><?= $key->nomor_anggota 
 								?></td>
-							<td><?= "" //$key->kelas_siswa 
+							<td><?= $key->nama 
 								?></td>
-							<td><?= "" //$key->alamat_siswa 
+							<td><?= $key->alamat 
 								?></td>
-							<td><?= "" //$key->nomor_telepon 
+							<td><?= $key->no_hp 
 								?></td>
 							<td>
 								<button href="#DETAIL<?= '' //$key->id_siswa 
@@ -48,7 +48,7 @@
 														?>" class="mb-1 mt-1 me-1 modal-basic btn btn-danger btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Hapus"><i class="fas fa-trash"></i></button>
 							</td>
 						</tr>
-						<?php //endforeach 
+						<?php endforeach 
 						?>
 					</tbody>
 				</table>
