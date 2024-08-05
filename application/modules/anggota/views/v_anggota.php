@@ -4,7 +4,7 @@
 		<?= $this->session->flashdata('pesan');
 		?>
 
-		<section class="card">
+		<section class="card card-featured card-featured-primary">
 			<header class="card-header">
 				<h2 class="card-title"><?= $title ?></h2>
 				<br>
@@ -41,7 +41,7 @@
 								?></td>
 							<td>
 								<button href="#DETAIL<?= '' //$key->id_siswa 
-													?>" class="mb-1 mt-1 me-1 modal-basic btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class=" fas fa-eye"></i></button>
+														?>" class="mb-1 mt-1 me-1 modal-basic btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class=" fas fa-eye"></i></button>
 								<button href="#edit<?= '' //$key->id_siswa 
 													?>" class="mb-1 mt-1 me-1 modal-basic btn btn-warning btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Edit"><i class="fas fa-edit"></i></button>
 								<button href="#delete<?= '' //$key->id_siswa 

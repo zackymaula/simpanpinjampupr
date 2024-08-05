@@ -1,7 +1,7 @@
 <div class="row">
     <div class="col-lg-12">
         <form id="form" action="<?= base_url('angsuran/tambah_aksi') ?>" class="form-horizontal" method="POST" onsubmit="return confirm('Yakin untuk menyimpan data?');">
-            <section class="card">
+            <section class="card card-primary">
                 <header class="card-header">
                     <h2 class="card-title">Detail Pinjaman</h2>
                 </header>
@@ -107,7 +107,7 @@
     </div>
 
     <div class="col-lg-12">
-        <section class="card">
+        <section class="card card-primary">
             <header class="card-header">
                 <div class="card-actions">
                 </div>
@@ -141,7 +141,16 @@
                         </tr>
                         <tr>
                             <td>4</td>
-                            <td></td>
+                            <td>
+                                <div class="col-lg-4">
+                                    <div class="input-group">
+                                        <span class="input-group-text">
+                                            <i class="fas fa-calendar-alt"></i>
+                                        </span>
+                                        <input type="text" name="tgl_angsuran" data-plugin-datepicker class="form-control" required placeholder="00/00/0000">
+                                    </div>
+                                </div>
+                            </td>
                             <td><a href="<?= base_url('angsuran/detail') ?>" class="btn btn-primary btn-sm"> Bayar Sekarang</a></td>
                         </tr>
                         <tr>

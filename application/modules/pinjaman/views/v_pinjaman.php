@@ -4,7 +4,7 @@
 		<?= $this->session->flashdata('pesan');
 		?>
 
-		<section class="card">
+		<section class="card card-featured card-featured-primary">
 			<header class="card-header">
 				<h2 class="card-title"><?= $title ?></h2>
 				<br>

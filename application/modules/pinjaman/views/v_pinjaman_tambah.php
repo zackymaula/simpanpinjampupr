@@ -1,7 +1,7 @@
 <div class="row">
     <div class="col-lg-12">
         <form id="form" action="<?= base_url('pinjaman/tambah_aksi') ?>" class="form-horizontal" method="POST" onsubmit="return confirm('Yakin untuk menyimpan data?');">
-            <section class="card">
+            <section class="card card-featured card-featured-primary">
                 <header class="card-header">
                     <h2 class="card-title"><?= $title ?></h2>
                 </header>
