@@ -33,8 +33,7 @@
 							<td><?= "" //$key->alamat_siswa 
 								?></td>
 							<td>
-								<button href="#DETAIL<?= '' //$key->id_siswa 
-													?>" class="mb-1 mt-1 me-1 modal-basic btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class=" fas fa-eye"></i></button>
+								<a href="<?= base_url('angsuran/detail') ?>" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Detail"><i class=" fas fa-eye"></i></a>
 							</td>
 						</tr>
 						<?php //endforeach 

@@ -13,4 +13,14 @@ class Angsuran extends CI_Controller
 		$this->load->view('v_angsuran');
 		$this->load->view('../../templates/footer');
 	}
+
+	public function detail()
+	{
+		$data['title'] = 'Detail Angsuran';
+
+		$this->load->view('../../templates/header', $data);
+		$this->load->view('../../templates/sidebar', $data);
+		$this->load->view('v_angsuran_detail');
+		$this->load->view('../../templates/footer');
+	}
 }
