@@ -21,7 +21,7 @@
 	<!-- Basic -->
 	<meta charset="UTF-8">
 
-	<title>Aplikasi Simpan Pinjam DPUPR</title>
+	<title>Simpan Pinjam DPUPR</title>
 	<link rel="icon" type="image/x-icon" href="<?= base_url('assets/template') ?>/img/logo-dinas/Logo_Kota_Kediri.png">
 
 	<meta name="keywords" content="HTML5 Admin Template" />
@@ -67,7 +67,7 @@
 
 			<div class="panel card-sign">
 				<div class="card-title-sign mt-3 text-end">
-					<h2 class="title text-uppercase font-weight m-0">Aplikasi Simpan Pinjam DPUPR</h2>
+					<h2 class="title text-uppercase font-weight m-0">Simpan Pinjam DPUPR</h2>
 				</div>
 				<div class="card-body">
 					<form action="<?php echo base_url('beranda') ?>" method="post">
